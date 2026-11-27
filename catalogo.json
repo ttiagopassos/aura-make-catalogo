@@ -1,0 +1,606 @@
+{
+  "atualizado_em": "2026-11-27",
+  "moeda": "BRL",
+  "categorias": [
+    {
+      "etapa": "primer",
+      "produtos": [
+        {
+          "nome": "Primer Facial Matificante MAC Studio Fix Mattifine 12HRS Shine-Control",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 237.73,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/primer-facial-matificante-mac-studio-fix-mattifine-12hrs-shine-control/p",
+          "por_que": "Primer matificante que ajuda a controlar a oleosidade e melhorar a textura da pele por até 12 horas.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Primer Fenty Beauty Grip Trip Hydrating",
+          "marca": "Fenty Beauty",
+          "faixa": "famosa",
+          "preco_referencia": 128.8,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/primer-fenty-beauty-grip-trip-hydrating-88994299-88994299.html",
+          "por_que": "Versão hidratante para pele seca, com fórmula primer + skincare que resiste ao suor e prolonga a make por até 12 horas.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Primer Facial Mari Maria Makeup Pore Perfect",
+          "marca": "Mari Maria Makeup",
+          "faixa": "intermediaria",
+          "preco_referencia": 55.92,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/primer-facial-mari-maria-makeup-pore-perfect/p",
+          "por_que": "Minimiza a aparência dos poros e deixa a pele com toque aveludado, pronta para a base.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Primer Fixador Dailus Blindagem Fix Tudo",
+          "marca": "Dailus",
+          "faixa": "acessivel",
+          "preco_referencia": 32.95,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/primer-fixador-dailus-blindagem-fix-tudo/p",
+          "por_que": "Multifuncional (primer, fixador e diluidor) que aumenta a durabilidade da maquiagem no dia a dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Primer Facial Max Love 3 em 1",
+          "marca": "Max Love",
+          "faixa": "acessivel",
+          "preco_referencia": 12.0,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/primer-facial-max-love-3-em-1/p",
+          "por_que": "Opção econômica para preparar a pele antes da base, com preço baixo e fácil de encontrar.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "base",
+      "produtos": [
+        {
+          "nome": "Base Líquida MAC Studio Fix Fluid",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 209.0,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/base-matte-mac-studio-fix-fluid-tons-claros/p",
+          "por_que": "Base de acabamento matte com ampla variedade de tons, clássica para pele oleosa e longa duração.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Base Líquida NARS Soft Matte Complete Foundation",
+          "marca": "NARS",
+          "faixa": "famosa",
+          "preco_referencia": 178.0,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/base-liquida-nars-soft-matte-complete-foundation-prd48343-998800221.html",
+          "por_que": "Alta cobertura com acabamento soft matte natural, resistente à oxidação e com duração anunciada de 16 horas.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Base Líquida Matte FPS 22 Maybelline NY Fit Me",
+          "marca": "Maybelline",
+          "faixa": "intermediaria",
+          "preco_referencia": 61.24,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/base-liquida-maybelline-fit-me-matte-fps22/p",
+          "por_que": "Controla a oleosidade por até 16 horas, com efeito matte, FPS 22 e aparência de poros menos visíveis.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Base Líquida Vult Iconic Matte",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 39.2,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/base-liquida-vult-iconic-matte/p",
+          "por_que": "Base vegana de acabamento matte natural e boa durabilidade, com preço acessível.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "corretivo",
+      "produtos": [
+        {
+          "nome": "Corretivo Líquido Hidratante MAC Studio Radiance 24hrs Luminous Lift",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 170.42,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/corretivo-liquido-hidratante-mac-studio-radiance-24hrs-luminous-lift/p",
+          "por_que": "Corretivo hidratante e luminoso, indicado para disfarçar olheiras sem ressecar a área dos olhos.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Corretivo NARS Soft Matte Complete Concealer",
+          "marca": "NARS",
+          "faixa": "famosa",
+          "preco_referencia": 196.0,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/corretivo-nars-soft-matte-complete-concealer-prd25406-11336.html",
+          "por_que": "Alta cobertura com efeito soft-focus e acabamento matte confortável, de longa duração.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Corretivo Líquido Boca Rosa",
+          "marca": "Boca Rosa",
+          "faixa": "intermediaria",
+          "preco_referencia": 41.94,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/corretivo-liquido-boca-rosa/p",
+          "por_que": "Alta cobertura com colágeno e vitamina E, bom para camuflar olheiras e manchas no dia a dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Corretivo Líquido Vult Iconic Matte",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 33.45,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/corretivo-liquido-vult-iconic-matte/p",
+          "por_que": "Alta cobertura com acabamento aveludado e longa duração, a um preço acessível.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "pó",
+      "produtos": [
+        {
+          "nome": "Pó Compacto Mineralizante MAC Skinfinish",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 269.54,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-compacto-mineralizante-mac-skinfinish/p",
+          "por_que": "Pó de cobertura média e acabamento dimensional natural, bom para finalizar a pele em todos os tipos.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Pó Compacto Maybelline Fit Me!",
+          "marca": "Maybelline",
+          "faixa": "intermediaria",
+          "preco_referencia": 76.43,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-compacto-maybelline-fit-me/p",
+          "por_que": "Pó compacto matte clássico para selar a base e controlar o brilho ao longo do dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Pó Compacto Translúcido Boca Rosa",
+          "marca": "Boca Rosa",
+          "faixa": "intermediaria",
+          "preco_referencia": 34.2,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-compacto-translucido-boca-rosa/p",
+          "por_que": "Pó translúcido que sela e matifica a maquiagem, deixando a pele aveludada com fixação prolongada.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Pó Compacto Vult Tradicional",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 22.1,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-compacto-tradicional-vult/p",
+          "por_que": "Fórmula vegana com efeito matte e toque seco, boa para selar a make no dia a dia.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "blush",
+      "produtos": [
+        {
+          "nome": "Blush em Pó Aveludado MAC Skinfinish Colourstruck",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 182.08,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/blush-em-po-aveludado-mac-skinfinish-colourstruck-blush/p",
+          "por_que": "Pigmentação intensa e acabamento aveludado, com cor que a marca anuncia por até 12 horas.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Blush Fenty Beauty Cheeks Out Freestyle",
+          "marca": "Fenty Beauty",
+          "faixa": "famosa",
+          "preco_referencia": 180.8,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/cool-berry-cheeks-out-blsh-blsh-510661.html",
+          "por_que": "Blush cremoso, leve e construível, com boa resistência a suor e umidade.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Blush Maybelline NY Fit Me",
+          "marca": "Maybelline",
+          "faixa": "intermediaria",
+          "preco_referencia": 66.13,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/blush-maybelline-fit-me/p",
+          "por_que": "Blush em pó compacto da linha Fit Me, fácil de esfumar para um acabamento natural.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Blush Compacto Vult Meu Blush",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 28.79,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/blush-compacto-vult-meu-blush/p",
+          "por_que": "Blush compacto acessível, com boa pigmentação para o dia a dia.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "contorno/bronzer",
+      "produtos": [
+        {
+          "nome": "Pó Bronzeador MAC Skinfinish Sunstruck Matte Bronzer",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 299.0,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-bronzeador-mac-skinfinish-sunstruck-matte-bronzer/p",
+          "por_que": "Bronzer matte de longa duração e à prova d'água, bom para um contorno sequinho e bronzeado.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Bronzer Cremoso NARS Laguna",
+          "marca": "NARS",
+          "faixa": "famosa",
+          "preco_referencia": 249.2,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/bronzer-cremoso-nars-laguna-88990306-88990306.html",
+          "por_que": "Bastão cremoso e hidratante que dá um bronzeado sutil e um contorno suave, fácil de esfumar.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Bronzer Compacto Mari Maria Makeup Tropical Tan Bronze Glow",
+          "marca": "Mari Maria Makeup",
+          "faixa": "intermediaria",
+          "preco_referencia": 95.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/bronzer-compacto-mari-maria-makeup-tropical-tan-bronze-glow-mm-1004-2-198313/p",
+          "por_que": "Bronzer compacto com glow, indicado para um bronzeado luminoso no rosto.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Pó Compacto Vult Soleil Bronze",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 28.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/po-compacto-vult-soleil/p",
+          "por_que": "Pó compacto da linha Soleil Bronze, opção acessível para bronze e finalização do rosto.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "iluminador",
+      "produtos": [
+        {
+          "nome": "Iluminador MAC Extra Dimension Skinfinish",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 297.68,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/iluminador-mac-extra-dimension-skinfinish/p",
+          "por_que": "Iluminador de longa duração com brilho metálico e efeito polido, para pontos altos do rosto.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Iluminador Fenty Beauty Killawatt Freestyle Highlighter",
+          "marca": "Fenty Beauty",
+          "faixa": "famosa",
+          "preco_referencia": 207.2,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/iluminador-fenty-killawatt-freestyle-highlighter-prd45240-11952.html",
+          "por_que": "Iluminador híbrido de brilho superfino, versátil para rosto, olhos e clavícula.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Iluminador Compacto Mari Maria Makeup Divine Glow",
+          "marca": "Mari Maria Makeup",
+          "faixa": "intermediaria",
+          "preco_referencia": 44.72,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/iluminador-compacto-mari-maria-makeup-divine-glow-610g/p",
+          "por_que": "Iluminador compacto com glow radiante, fácil de aplicar nos pontos altos do rosto.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Iluminador Facial em Pó Compacto Vult Meu Glow Champagne",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 29.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/iluminador-facial-em-po-compacto-meu-glow-vult---champagne-220886/p",
+          "por_que": "Iluminador compacto no tom champagne, opção acessível para um glow no dia a dia.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "sombra (paleta)",
+      "produtos": [
+        {
+          "nome": "Paleta de Sombras Too Faced Sweet Peach",
+          "marca": "Too Faced",
+          "faixa": "famosa",
+          "preco_referencia": 261.59,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/paleta-de-sombras-too-faced-sweet-peach/p",
+          "por_que": "Paleta icônica com nudes de pêssego, alta pigmentação e aroma característico, boa para looks do dia e da noite.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Paleta de Sombras MAC Connect In Colour Unfiltered Nudes",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 372.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/paleta-de-sombras-mac-connect-in-colour-eye-shadow-palette-unfiltered-nudes/p",
+          "por_que": "Paleta de nudes pigmentados da MAC, versátil para montar looks naturais ou esfumados.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Paleta de Sombras Bruna Tavares BT Transition",
+          "marca": "Bruna Tavares",
+          "faixa": "intermediaria",
+          "preco_referencia": 75.91,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/paleta-de-sombras-bt-transition/p",
+          "por_que": "Paleta pensada para transições sofisticadas, boa para makes elegantes em várias ocasiões.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Paleta de Sombras Vult Essentials Neutrals",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 36.79,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/paleta-de-sombras-vult-essentials-neutrals/p",
+          "por_que": "Paleta compacta com tons neutros essenciais para o dia a dia, a um preço acessível.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "delineador",
+      "produtos": [
+        {
+          "nome": "Caneta Delineadora MAC Brushstroke 24h",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 174.13,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/caneta-delineadora-mac-brushstroke-24h/p",
+          "por_que": "Ponta tipo pincel para um traço preciso e definido, com duração anunciada de até 24 horas.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Delineador Líquido Maybelline Tattoo Liner Play",
+          "marca": "Maybelline",
+          "faixa": "intermediaria",
+          "preco_referencia": 63.85,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/delineador-liquido-maybelline-tattoo-liner-play/p",
+          "por_que": "Delineador líquido que não borra nem descama, bom para um traço marcado no dia a dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Delineador Líquido Matte à Prova d'Água Vult Preto 2,5 ml",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 21.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/vult-delineador-liquido-matte-a-prova-d-agua-preto-25-ml-236142/p",
+          "por_que": "Delineador preto matte à prova d'água, opção acessível para um traço que aguenta umidade.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "máscara de cílios",
+      "produtos": [
+        {
+          "nome": "Máscara de Cílios Too Faced Better Than Sex",
+          "marca": "Too Faced",
+          "faixa": "famosa",
+          "preco_referencia": 163.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/mascara-de-cilios-too-faced-better-than-sex/p",
+          "por_que": "Máscara clássica de volume extremo, alongamento e curvatura, para um olhar mais dramático.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Máscara de Cílios MAC Stack",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 205.93,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/mascara-de-cilios-mac-stack/p",
+          "por_que": "Permite construir volume em camadas com definição, boa para um olhar marcado e duradouro.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Máscara de Cílios Mari Maria Makeup Lash Up",
+          "marca": "Mari Maria Makeup",
+          "faixa": "intermediaria",
+          "preco_referencia": 55.92,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/mascara-de-cilios-mari-maria-makeup-lash-up/p",
+          "por_que": "Focada em definição e alongamento, boa para um olhar mais aberto no dia a dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Máscara de Cílios Vult Extreme Fio a Fio 10g",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 32.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/vult-extreme-fio-a-fio-mascara-de-cilios-10g-240737/p",
+          "por_que": "Máscara fio a fio acessível, para alongar e definir os cílios sem pesar tanto no orçamento.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "lápis de boca",
+      "produtos": [
+        {
+          "nome": "Lápis Labial MAC Lip Pencil",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 136.0,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/lapis-labial-lip-pencil-7430-13464.html",
+          "por_que": "Lápis cremoso e preciso, clássico para delimitar a boca e prolongar a duração do batom.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Lapiseira Labial Bruna Tavares BT Lipshape",
+          "marca": "Bruna Tavares",
+          "faixa": "intermediaria",
+          "preco_referencia": 19.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/lapiseira-labial-bruna-tavares-bt-lipshape/p",
+          "por_que": "Lapiseira prática para um contorno labial nítido, com bom custo-benefício.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Lapiseira Labial Vult Rosé 0,35g",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 16.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/vult-lapiseira-labial-rose-035g-242019/p",
+          "por_que": "Lapiseira retrátil no tom rosè, acessível para contornar e preencher os lábios no dia a dia.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "batom",
+      "produtos": [
+        {
+          "nome": "Batom M·A·C MACximal Silky Matte",
+          "marca": "MAC",
+          "faixa": "famosa",
+          "preco_referencia": 99.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/batom-mac-macximal-silky-matte-lipstick/p",
+          "por_que": "Batom matte aveludado da linha MACximal, com cor intensa e acabamento sedoso.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Batom Líquido Fenty Beauty Stunna Lip Paint",
+          "marca": "Fenty Beauty",
+          "faixa": "famosa",
+          "preco_referencia": 164.0,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/batom-liquido-de-longa-duracao-fenty-stunna-lip-paint-prd45264-11955.html",
+          "por_que": "Batom líquido matte de longa duração e pigmentação intensa, com aplicador preciso.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Batom Líquido Maybelline NY SuperStay Vinyl Ink",
+          "marca": "Maybelline",
+          "faixa": "intermediaria",
+          "preco_referencia": 87.31,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/batom-labial-maybelline-superstay-vinyl-ink/p",
+          "por_que": "Acabamento vinil/espelhado de longa duração, que mantém os lábios brilhantes ao longo do dia.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Batom Labial Vult Hidra Lips",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 22.39,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/batom-labial-vult-hidra-lips/p",
+          "por_que": "Alta pigmentação já na primeira passada, textura cremosa e hidratação anunciada por até 5 horas.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "esponja de maquiagem",
+      "produtos": [
+        {
+          "nome": "Kit Real Techniques Esponjas – Esponja para Base + Esponja para Pó",
+          "marca": "Real Techniques",
+          "faixa": "famosa",
+          "preco_referencia": 67.4,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/real-techniques--esponjas-kit-esponja-para-base-esponja-para-po/p",
+          "por_que": "Kit com esponja para base/corretivo e outra para pó, facilitando a aplicação e a selagem.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Esponja Mari Maria Makeup Blender 3D",
+          "marca": "Mari Maria Makeup",
+          "faixa": "intermediaria",
+          "preco_referencia": 39.92,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/esponja-mari-maria-makeup-blender-3d/p",
+          "por_que": "Esponja 3D de boa performance, que ajuda a aplicar a base com menos desperdício de produto.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Esponja Belliz Make-Up",
+          "marca": "Belliz",
+          "faixa": "acessivel",
+          "preco_referencia": 7.9,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/esponja-belliz-make-up/p",
+          "por_que": "Esponja simples e barata, com tamanho e textura adequados para aplicar a maquiagem no dia a dia.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "etapa": "kit de pincéis",
+      "produtos": [
+        {
+          "nome": "Kit de Pincéis Real Techniques Best Selling Blends",
+          "marca": "Real Techniques",
+          "faixa": "famosa",
+          "preco_referencia": 380.0,
+          "loja": "Sephora",
+          "url": "https://www.sephora.com.br/kit-de-pinceis-real-techniques-best-selling-blends-9090775626-9090775626.html",
+          "por_que": "Kit completo com 10 pincéis e nécessaire, cobrindo base, corretivo e olhos com boa performance.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Océane Mini Brush Kit com 5 Pincéis",
+          "marca": "Océane",
+          "faixa": "intermediaria",
+          "preco_referencia": 94.79,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/oceane-mini-brush-kit-com-5-pinceis/p",
+          "por_que": "Kit portátil com 5 mini pincéis, prático para levar na bolsa e retocar a make.",
+          "verificado_em": "2026-11-27"
+        },
+        {
+          "nome": "Vult Mega Metal Kit de Pincéis com 3 Unidades",
+          "marca": "Vult",
+          "faixa": "acessivel",
+          "preco_referencia": 63.99,
+          "loja": "Época Cosméticos",
+          "url": "https://www.epocacosmeticos.com.br/vult-mega-metal-kit-de-pinceis-com-3-unidades/p",
+          "por_que": "Kit de 3 pincéis (pó, língua de gato e chanfrado) com bom custo-benefício para o essencial do rosto.",
+          "verificado_em": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}
