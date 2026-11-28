@@ -1,0 +1,171 @@
+[
+ {
+  "id": "base",
+  "titulo": "Base",
+  "texto": "Vamos aplicar a base? Use pouquinha quantidade e uma esponja levemente úmida. Coloque pontinhos no rosto: testa, bochechas, nariz e queixo. Agora dê batidinhas, de dentro para fora. Depois esfume no maxilar e no pescoço, para não marcar. Pronto, uma pele leve e natural!",
+  "dicas": [
+   "Pouca quantidade",
+   "Pontinhos no rosto",
+   "Batidinhas, de dentro p/ fora",
+   "Esfume no maxilar e pescoço"
+  ],
+  "audio_existente": true,
+  "chars": 270
+ },
+ {
+  "id": "limpeza",
+  "titulo": "Limpeza",
+  "texto": "Vamos começar pela limpeza! Use um sabonete suave para o seu tipo de pele. Massageie com movimentos circulares, enxágue com água morna e seque o rosto sem esfregar. Pele limpa, make que dura mais!",
+  "dicas": [
+   "Sabonete suave",
+   "Movimentos circulares",
+   "Água morna",
+   "Seque sem esfregar"
+  ],
+  "chars": 196
+ },
+ {
+  "id": "hidratacao",
+  "titulo": "Hidratação",
+  "texto": "Hora de hidratar! Aplique o hidratante em camada fina, com a ponta dos dedos, do centro do rosto para fora. Não esqueça do pescoço. Espere um minutinho para absorver antes de seguir com a make.",
+  "dicas": [
+   "Camada fina",
+   "Do centro para fora",
+   "Inclua o pescoço",
+   "Espere 1 minuto"
+  ],
+  "chars": 193
+ },
+ {
+  "id": "skincare",
+  "titulo": "Skincare e protetor",
+  "texto": "Antes da make, o protetor solar! Use uma quantidade equivalente a duas linhas de dedo, espalhe no rosto e no pescoço e deixe secar. Ele protege a pele e ainda ajuda a base a deslizar melhor.",
+  "dicas": [
+   "Protetor solar sempre",
+   "Rosto e pescoço",
+   "Deixe secar",
+   "Base desliza melhor"
+  ],
+  "chars": 190
+ },
+ {
+  "id": "preparacao",
+  "titulo": "Preparação com primer",
+  "texto": "Vamos preparar a pele! Coloque um pouquinho de primer só onde você mais precisa: zona T e ao redor do nariz. Espalhe com os dedos, em batidinhas leves, e espere secar. A make fica uniforme e dura mais.",
+  "dicas": [
+   "Pouco produto",
+   "Foco na zona T",
+   "Batidinhas leves",
+   "Espere secar"
+  ],
+  "chars": 201
+ },
+ {
+  "id": "corretivo",
+  "titulo": "Corretivo",
+  "texto": "Agora o corretivo! Coloque pequenos pontos só embaixo dos olhos, nos cantinhos do nariz e em manchinhas. Esfume com a ponta dos dedos ou esponja, com batidinhas suaves. Menos é mais!",
+  "dicas": [
+   "Só onde precisa",
+   "Olheiras e cantinhos",
+   "Batidinhas suaves",
+   "Menos é mais"
+  ],
+  "chars": 182
+ },
+ {
+  "id": "po",
+  "titulo": "Pó",
+  "texto": "Para selar a make, use o pó! Pegue pouco no pincel, sacuda o excesso e passe só na zona T: testa, nariz e queixo. Pressione de leve, sem esfregar. Assim a pele fica macia e sem brilho demais.",
+  "dicas": [
+   "Pouco no pincel",
+   "Sacuda o excesso",
+   "Só na zona T",
+   "Pressione de leve"
+  ],
+  "chars": 191
+ },
+ {
+  "id": "blush_contorno",
+  "titulo": "Blush e contorno",
+  "texto": "Vamos dar vida ao rosto! Sorria e aplique o blush na parte mais alta das bochechas, esfumando em direção às têmporas. Se usar contorno, passe sob a maçã do rosto, sempre esfumando bem.",
+  "dicas": [
+   "Sorria para achar a maçã",
+   "Esfume até as têmporas",
+   "Contorno sob a maçã",
+   "Esfume bem"
+  ],
+  "chars": 184
+ },
+ {
+  "id": "iluminador",
+  "titulo": "Iluminador",
+  "texto": "Para um brilho lindo, o iluminador! Com o dedo ou um pincel pequeno, toque nos pontos altos: topo das maçãs, arco da sobrancelha, ponta do nariz e arco do cupido. Só um toque, para brilhar sem exagero.",
+  "dicas": [
+   "Pontos altos do rosto",
+   "Maçãs e arco do cupido",
+   "Pincel pequeno",
+   "Só um toque"
+  ],
+  "chars": 201
+ },
+ {
+  "id": "sombra",
+  "titulo": "Sombra",
+  "texto": "Vamos aos olhos! Comece com um tom claro em toda a pálpebra. Depois, com o pincel de esfumar, leve um tom médio no côncavo, com movimentos de vai e vem. Esfume bem as bordas para um efeito suave.",
+  "dicas": [
+   "Tom claro na pálpebra",
+   "Tom médio no côncavo",
+   "Vai e vem com o pincel",
+   "Esfume as bordas"
+  ],
+  "chars": 195
+ },
+ {
+  "id": "delineado",
+  "titulo": "Delineado",
+  "texto": "O delineado! Apoie o cotovelo numa superfície e olhe para frente. Faça pequenos traços rentes aos cílios superiores, ligando um ao outro. Para um gatinho, puxe o traço para cima, na direção da ponta da sobrancelha.",
+  "dicas": [
+   "Apoie o cotovelo",
+   "Pequenos traços",
+   "Rente aos cílios",
+   "Gatinho para cima"
+  ],
+  "chars": 214
+ },
+ {
+  "id": "mascara",
+  "titulo": "Máscara de cílios",
+  "texto": "Máscara de cílios! Olhe para baixo, encoste a escova na raiz dos cílios e suba fazendo zigue-zague. Depois passe nos cílios de baixo com a ponta da escova. Espere secar antes de piscar muito!",
+  "dicas": [
+   "Comece na raiz",
+   "Suba em zigue-zague",
+   "Cílios de baixo",
+   "Espere secar"
+  ],
+  "chars": 191
+ },
+ {
+  "id": "sobrancelhas",
+  "titulo": "Sobrancelhas",
+  "texto": "Vamos às sobrancelhas! Escove os fios para cima. Preencha os espaços com traços curtos, no sentido dos pelos, começando um pouco depois do início. Finalize escovando de novo para ficar natural.",
+  "dicas": [
+   "Escove para cima",
+   "Traços curtos",
+   "No sentido dos fios",
+   "Finalize escovando"
+  ],
+  "chars": 193
+ },
+ {
+  "id": "labios",
+  "titulo": "Lábios",
+  "texto": "Para os lábios, comece contornando com o lápis, e depois preencha por dentro, para o batom durar mais. Aplique o batom do centro para as extremidades. Para finalizar, pressione um lencinho de leve.",
+  "dicas": [
+   "Contorne com o lápis",
+   "Preencha por dentro",
+   "Do centro para fora",
+   "Pressione um lencinho"
+  ],
+  "chars": 197
+ }
+]
