@@ -1,0 +1,118 @@
+{
+ "versao": 1,
+ "atualizado_em": "2026-11-28",
+ "videos": [
+  {
+   "etapa_id": "base",
+   "titulo": "Base",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/base.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/base.jpg",
+   "duracao_s": 17.1,
+   "bytes": 1067783
+  },
+  {
+   "etapa_id": "limpeza",
+   "titulo": "Limpeza",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/limpeza.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/limpeza.jpg",
+   "duracao_s": 13.2,
+   "bytes": 787626
+  },
+  {
+   "etapa_id": "hidratacao",
+   "titulo": "Hidratação",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/hidratacao.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/hidratacao.jpg",
+   "duracao_s": 11.5,
+   "bytes": 688158
+  },
+  {
+   "etapa_id": "skincare",
+   "titulo": "Skincare e protetor",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/skincare.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/skincare.jpg",
+   "duracao_s": 12.3,
+   "bytes": 730050
+  },
+  {
+   "etapa_id": "preparacao",
+   "titulo": "Preparação com primer",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/preparacao.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/preparacao.jpg",
+   "duracao_s": 14.7,
+   "bytes": 862614
+  },
+  {
+   "etapa_id": "corretivo",
+   "titulo": "Corretivo",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/corretivo.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/corretivo.jpg",
+   "duracao_s": 12.6,
+   "bytes": 747228
+  },
+  {
+   "etapa_id": "po",
+   "titulo": "Pó",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/po.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/po.jpg",
+   "duracao_s": 14.5,
+   "bytes": 846285
+  },
+  {
+   "etapa_id": "blush_contorno",
+   "titulo": "Blush e contorno",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno.jpg",
+   "duracao_s": 11.8,
+   "bytes": 702619
+  },
+  {
+   "etapa_id": "iluminador",
+   "titulo": "Iluminador",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/iluminador.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/iluminador.jpg",
+   "duracao_s": 15.7,
+   "bytes": 975414
+  },
+  {
+   "etapa_id": "sombra",
+   "titulo": "Sombra",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/sombra.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/sombra.jpg",
+   "duracao_s": 12.9,
+   "bytes": 771289
+  },
+  {
+   "etapa_id": "delineado",
+   "titulo": "Delineado",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/delineado.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/delineado.jpg",
+   "duracao_s": 14.5,
+   "bytes": 856675
+  },
+  {
+   "etapa_id": "mascara",
+   "titulo": "Máscara de cílios",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara.jpg",
+   "duracao_s": 13.9,
+   "bytes": 819982
+  },
+  {
+   "etapa_id": "sobrancelhas",
+   "titulo": "Sobrancelhas",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/sobrancelhas.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/sobrancelhas.jpg",
+   "duracao_s": 12.6,
+   "bytes": 757911
+  },
+  {
+   "etapa_id": "labios",
+   "titulo": "Lábios",
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios.jpg",
+   "duracao_s": 11.3,
+   "bytes": 672235
+  }
+ ]
+}
