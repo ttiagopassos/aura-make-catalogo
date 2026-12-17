@@ -1,5 +1,5 @@
 {
- "versao": 5,
+ "versao": 6,
  "atualizado_em": "2026-12-16",
  "videos": [
   {
@@ -13,18 +13,18 @@
   {
    "etapa_id": "blush_contorno",
    "titulo": "Blush e contorno",
-   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1.mp4",
-   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1.jpg",
-   "duracao_s": 11.64,
-   "bytes": 3378012
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v2.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v2.jpg",
+   "duracao_s": 15.28,
+   "bytes": 4948149
   },
   {
    "etapa_id": "mascara",
    "titulo": "Máscara de cílios",
-   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1.mp4",
-   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1.jpg",
-   "duracao_s": 13.72,
-   "bytes": 4273958
+   "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v2.mp4",
+   "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v2.jpg",
+   "duracao_s": 16.28,
+   "bytes": 3827371
   },
   {
    "etapa_id": "labios",
