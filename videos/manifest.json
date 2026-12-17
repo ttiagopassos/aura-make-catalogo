@@ -1,5 +1,5 @@
 {
-  "versao": 9,
+  "versao": 10,
   "atualizado_em": "2026-12-17",
   "videos": [
     {
@@ -13,26 +13,26 @@
     {
       "etapa_id": "blush_contorno",
       "titulo": "Blush e contorno",
-      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1n2.mp4",
-      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1n2.jpg",
-      "duracao_s": 15.4,
-      "bytes": 3793710
+      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1.mp4",
+      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/blush_contorno_avatar_v1.jpg",
+      "duracao_s": 11.64,
+      "bytes": 3378012
     },
     {
       "etapa_id": "mascara",
       "titulo": "Máscara de cílios",
-      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1n2.mp4",
-      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1n2.jpg",
-      "duracao_s": 16.4,
-      "bytes": 4051031
+      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1.mp4",
+      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/mascara_avatar_v1.jpg",
+      "duracao_s": 13.72,
+      "bytes": 4273958
     },
     {
       "etapa_id": "labios",
       "titulo": "Lábios",
-      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios_avatar_v1n2.mp4",
-      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios_avatar_v1n2.jpg",
-      "duracao_s": 15.96,
-      "bytes": 3412353
+      "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios_avatar_v1.mp4",
+      "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/labios_avatar_v1.jpg",
+      "duracao_s": 11.2,
+      "bytes": 3035927
     }
   ]
 }
