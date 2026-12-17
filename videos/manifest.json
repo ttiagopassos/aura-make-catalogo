@@ -1,5 +1,5 @@
 {
- "versao": 3,
+ "versao": 4,
  "atualizado_em": "2026-12-16",
  "videos": [
   {
@@ -7,8 +7,8 @@
    "titulo": "Base",
    "url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/base.mp4",
    "poster_url": "https://github.com/ttiagopassos/aura-make-catalogo/releases/download/videos-v1/base.jpg",
-   "duracao_s": 18.64,
-   "bytes": 4515174
+   "duracao_s": 18.44,
+   "bytes": 5481917
   },
   {
    "etapa_id": "limpeza",
